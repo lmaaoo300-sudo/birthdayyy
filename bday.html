@@ -1,0 +1,492 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Hazel ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090b17;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --red: #ff4655;
+    --pink: #ff8fb3;
+    --dark: #090b17;
+}
+
+.page {
+    min-height: 100vh;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+    position: relative;
+    overflow: hidden;
+    animation: appear 0.8s ease;
+}
+
+.page.active {
+    display: flex;
+}
+
+@keyframes appear {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.bg {
+    position: absolute;
+    inset: 0;
+    background:
+    radial-gradient(circle at 20% 20%, #ff465526, transparent 35%),
+    radial-gradient(circle at 80% 80%, #ff8fb326, transparent 35%),
+    linear-gradient(135deg,#090b17,#15172b,#090b17);
+    z-index: -2;
+}
+
+.grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+    linear-gradient(#ff465510 1px, transparent 1px),
+    linear-gradient(90deg,#ff465510 1px, transparent 1px);
+    background-size: 45px 45px;
+    mask-image: linear-gradient(transparent, black, transparent);
+    z-index: -1;
+}
+
+.tag {
+    color: var(--red);
+    letter-spacing: 5px;
+    font-family: Orbitron;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: Orbitron;
+    font-size: clamp(35px,7vw,75px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-shadow: 0 0 25px #ff465566;
+}
+
+h1 span {
+    color: var(--red);
+}
+
+.subtitle {
+    color: #ddd;
+    max-width: 650px;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+button {
+    border: none;
+    padding: 16px 35px;
+    background: var(--red);
+    color: white;
+    font-family: Orbitron;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+    clip-path: polygon(8% 0,100% 0,100% 75%,92% 100%,0 100%,0 25%);
+    box-shadow: 0 0 25px #ff465555;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: #ff7180;
+    box-shadow: 0 0 40px #ff4655;
+}
+
+.heart {
+    font-size: 65px;
+    margin-bottom: 25px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%,100% {transform:scale(1);}
+    50% {transform:scale(1.2);}
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 18px;
+    width: min(900px,100%);
+    margin: 25px 0 35px;
+}
+
+.card {
+    padding: 25px;
+    background: #ffffff0b;
+    border: 1px solid #ff8fb344;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    transition: .3s;
+    line-height: 1.8;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--pink);
+    box-shadow: 0 0 25px #ff8fb333;
+}
+
+.card .emoji {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    color: var(--pink);
+    margin-bottom: 10px;
+}
+
+.love-title {
+    color: var(--pink);
+}
+
+.valorant-title {
+    color: var(--red);
+}
+
+.small {
+    font-size: 12px;
+    color: #aaa;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.footer {
+    margin-top: 30px;
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.floating {
+    position: fixed;
+    bottom: -30px;
+    font-size: 20px;
+    animation: floatUp 7s linear infinite;
+    pointer-events: none;
+    z-index: 5;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.final-message {
+    max-width: 700px;
+    padding: 30px;
+    background: #ff8fb310;
+    border: 1px solid #ff8fb355;
+    border-radius: 15px;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: var(--red);
+    transition: width .5s;
+    z-index: 10;
+}
+
+@media(max-width:600px) {
+    .subtitle {font-size:14px;}
+    .card {padding:20px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+<div class="bg"></div>
+<div class="grid"></div>
+
+<div class="tag">VALORANT // SPECIAL EVENT</div>
+<div class="heart">❤️</div>
+
+<h1>HAPPY BIRTHDAY<br><span>HAZEL</span></h1>
+
+<p class="subtitle">
+A special agent has entered the server.<br>
+Today's mission is different. No enemies. No ranked games.<br>
+Just YOU, lots of love, and a whole lot of surprises.
+</p>
+
+<button onclick="nextPage(2)">ACCEPT MISSION ❤️ →</button>
+
+<div class="footer">CLASSIFIED MISSION // ONLY FOR HAZEL</div>
+</section>
+
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+<div class="bg"></div>
+<div class="grid"></div>
+
+<div class="tag">MISSION 01 // LOVE DETECTED</div>
+<div class="heart">💗</div>
+
+<h1 class="love-title">LOVE BOMBING<br>INCOMING!</h1>
+
+<p class="subtitle">
+WARNING: The following messages contain an unreasonable
+amount of affection. Proceed with a smile.
+</p>
+
+<div class="cards">
+<div class="card">
+<div class="emoji">🥹</div>
+<h3>THE LUCKIEST</h3>
+Meeting you was genuinely one of the luckiest things
+that happened to me. Out of everyone in this world,
+somehow I got to meet YOU.
+</div>
+
+<div class="card">
+<div class="emoji">🌷</div>
+<h3>YOUR EXISTENCE</h3>
+I hope you realise how special you are.
+You make ordinary days feel a little more magical.
+</div>
+
+<div class="card">
+<div class="emoji">💌</div>
+<h3>MY FAVOURITE PERSON</h3>
+If I could choose all over again, I'd still be
+so happy that our paths crossed.
+</div>
+
+<div class="card">
+<div class="emoji">🫶</div>
+<h3>ONE MORE THING</h3>
+You deserve all the happiness, love and beautiful
+things this world has to offer.
+</div>
+</div>
+
+<button onclick="nextPage(3)">MORE SURPRISES? →</button>
+</section>
+
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+<div class="bg"></div>
+<div class="grid"></div>
+
+<div class="tag">MISSION 02 // RADIANT DETECTED</div>
+<div class="heart">🎮</div>
+
+<h1 class="valorant-title">
+YOU'RE A<br>VALORANT PRO!
+</h1>
+
+<p class="subtitle">
+Okay, let's talk about the most dangerous player in the server...
+</p>
+
+<div class="cards">
+
+<div class="card">
+<div class="emoji">🎯</div>
+<h3>AIM: 100/10</h3>
+Your aim might be deadly, but your smile is even more powerful.
+</div>
+
+<div class="card">
+<div class="emoji">👑</div>
+<h3>RADIANT MATERIAL</h3>
+Not just a pro player, you're literally the MVP of my heart.
+</div>
+
+<div class="card">
+<div class="emoji">💗</div>
+<h3>MY CUTUT SWEETHEART</h3>
+Even if you bottom frag, you're still my favourite player.
+</div>
+
+<div class="card">
+<div class="emoji">🏆</div>
+<h3>PERFECT SCORE</h3>
+No leaderboard can measure how special you are.
+</div>
+
+</div>
+
+<p class="subtitle">
+May your birthday have more wins than your best ranked session!
+</p>
+
+<button onclick="nextPage(4)">UNLOCK FINAL MESSAGE 💌 →</button>
+</section>
+
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+<div class="bg"></div>
+<div class="grid"></div>
+
+<div class="tag">MISSION 03 // FINAL TRANSMISSION</div>
+<div class="heart">💝</div>
+
+<h1 class="love-title">
+ONE LAST<br>MESSAGE...
+</h1>
+
+<div class="final-message">
+Happy Birthday, Hazel! ❤️
+
+<br><br>
+
+I genuinely hope your day is as beautiful and amazing
+as you are. I hope this new chapter of your life brings
+you endless happiness, countless memories, success,
+and everything you've ever wished for.
+
+<br><br>
+
+I'm so glad I got to meet you. You really are someone
+I'm grateful to have crossed paths with, and I hope
+you never forget how special you are.
+
+<br><br>
+
+Keep being your adorable, chaotic, talented self.
+Keep winning games, keep smiling, and never stop
+being YOU.
+
+<br><br>
+
+And remember...
+
+<br><br>
+
+<strong style="color:#ff8fb3;font-size:20px;">
+You're my favourite notification. ❤️
+</strong>
+
+<br><br>
+
+HAPPY BIRTHDAY, MY CUTUT SWEETHEART! 🫶
+</div>
+
+<br><br>
+
+<button onclick="nextPage(5)">ONE LAST SURPRISE? 🎀</button>
+
+<div class="footer">MISSION COMPLETE // HAZEL IS THE MVP</div>
+</section>
+
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+<div class="bg"></div>
+<div class="grid"></div>
+
+<div class="tag">BONUS ROUND // INFINITE LOVE</div>
+<div class="heart">💖</div>
+
+<h1>YOU'RE THE<br><span>MVP, HAZEL.</span></h1>
+
+<p class="subtitle">
+Server status: Full of love.<br>
+Agent status: Extremely adorable.<br>
+Birthday status: ABSOLUTELY LEGENDARY.
+<br><br>
+No matter how many rounds we play,
+you're always going to be a favourite.
+<br><br>
+Sending you the biggest virtual birthday hug
+and a million imaginary heart-shaped presents.
+</p>
+
+<div style="font-size:45px;margin:15px;">🎂 💗 🎮 🌷</div>
+
+<button onclick="restart()">PLAY AGAIN ↻</button>
+
+<div class="footer">GG WP // WITH LOVE ❤️</div>
+</section>
+
+
+<script>
+let currentPage = 1;
+
+function nextPage(number) {
+    document.getElementById("page" + currentPage)
+        .classList.remove("active");
+
+    currentPage = number;
+
+    document.getElementById("page" + currentPage)
+        .classList.add("active");
+
+    document.getElementById("progress").style.width =
+        (number / 5 * 100) + "%";
+
+    window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function restart() {
+    nextPage(1);
+}
+
+// Floating hearts
+const emojis = ["❤️","💗","💕","✨","🌷","💖"];
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "floating";
+    heart.innerHTML = emojis[
+        Math.floor(Math.random() * emojis.length)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+    heart.style.fontSize = (15 + Math.random() * 20) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(),10000);
+}
+
+setInterval(createHeart,500);
+</script>
+
+</body>
+</html>
