@@ -1,492 +1,205 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday Hazel ❤️</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090811">
+<title>HAZEL.exe — Love Protocol</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap');
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    background: #090b17;
-    color: white;
-    font-family: 'Poppins', sans-serif;
-    overflow-x: hidden;
-}
-
-:root {
-    --red: #ff4655;
-    --pink: #ff8fb3;
-    --dark: #090b17;
-}
-
-.page {
-    min-height: 100vh;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    text-align: center;
-    padding: 30px 20px;
-    position: relative;
-    overflow: hidden;
-    animation: appear 0.8s ease;
-}
-
-.page.active {
-    display: flex;
-}
-
-@keyframes appear {
-    from {opacity: 0; transform: translateY(20px);}
-    to {opacity: 1; transform: translateY(0);}
-}
-
-.bg {
-    position: absolute;
-    inset: 0;
-    background:
-    radial-gradient(circle at 20% 20%, #ff465526, transparent 35%),
-    radial-gradient(circle at 80% 80%, #ff8fb326, transparent 35%),
-    linear-gradient(135deg,#090b17,#15172b,#090b17);
-    z-index: -2;
-}
-
-.grid {
-    position: absolute;
-    inset: 0;
-    background-image:
-    linear-gradient(#ff465510 1px, transparent 1px),
-    linear-gradient(90deg,#ff465510 1px, transparent 1px);
-    background-size: 45px 45px;
-    mask-image: linear-gradient(transparent, black, transparent);
-    z-index: -1;
-}
-
-.tag {
-    color: var(--red);
-    letter-spacing: 5px;
-    font-family: Orbitron;
-    font-size: 12px;
-    margin-bottom: 25px;
-}
-
-h1 {
-    font-family: Orbitron;
-    font-size: clamp(35px,7vw,75px);
-    line-height: 1.2;
-    margin-bottom: 20px;
-    text-shadow: 0 0 25px #ff465566;
-}
-
-h1 span {
-    color: var(--red);
-}
-
-.subtitle {
-    color: #ddd;
-    max-width: 650px;
-    font-size: 16px;
-    line-height: 1.9;
-    margin-bottom: 35px;
-}
-
-button {
-    border: none;
-    padding: 16px 35px;
-    background: var(--red);
-    color: white;
-    font-family: Orbitron;
-    font-size: 13px;
-    letter-spacing: 1px;
-    cursor: pointer;
-    transition: 0.3s;
-    clip-path: polygon(8% 0,100% 0,100% 75%,92% 100%,0 100%,0 25%);
-    box-shadow: 0 0 25px #ff465555;
-}
-
-button:hover {
-    transform: scale(1.08);
-    background: #ff7180;
-    box-shadow: 0 0 40px #ff4655;
-}
-
-.heart {
-    font-size: 65px;
-    margin-bottom: 25px;
-    animation: heartbeat 1.5s infinite;
-}
-
-@keyframes heartbeat {
-    0%,100% {transform:scale(1);}
-    50% {transform:scale(1.2);}
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-    gap: 18px;
-    width: min(900px,100%);
-    margin: 25px 0 35px;
-}
-
-.card {
-    padding: 25px;
-    background: #ffffff0b;
-    border: 1px solid #ff8fb344;
-    border-radius: 12px;
-    backdrop-filter: blur(10px);
-    transition: .3s;
-    line-height: 1.8;
-}
-
-.card:hover {
-    transform: translateY(-8px);
-    border-color: var(--pink);
-    box-shadow: 0 0 25px #ff8fb333;
-}
-
-.card .emoji {
-    font-size: 30px;
-    margin-bottom: 12px;
-}
-
-.card h3 {
-    color: var(--pink);
-    margin-bottom: 10px;
-}
-
-.love-title {
-    color: var(--pink);
-}
-
-.valorant-title {
-    color: var(--red);
-}
-
-.small {
-    font-size: 12px;
-    color: #aaa;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
-}
-
-.footer {
-    margin-top: 30px;
-    color: #777;
-    font-size: 11px;
-    letter-spacing: 2px;
-}
-
-.floating {
-    position: fixed;
-    bottom: -30px;
-    font-size: 20px;
-    animation: floatUp 7s linear infinite;
-    pointer-events: none;
-    z-index: 5;
-}
-
-@keyframes floatUp {
-    to {
-        transform: translateY(-110vh) rotate(360deg);
-        opacity: 0;
-    }
-}
-
-.final-message {
-    max-width: 700px;
-    padding: 30px;
-    background: #ff8fb310;
-    border: 1px solid #ff8fb355;
-    border-radius: 15px;
-    line-height: 2;
-    font-size: 16px;
-}
-
-.progress {
-    position: fixed;
-    top: 0;
-    left: 0;
-    height: 3px;
-    background: var(--red);
-    transition: width .5s;
-    z-index: 10;
-}
-
-@media(max-width:600px) {
-    .subtitle {font-size:14px;}
-    .card {padding:20px;}
-}
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Orbitron:wght@500;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap');
+:root{--red:#ff4655;--pink:#ff9bc4;--hot:#ff5c9a;--bg:#090811;--panel:rgba(23,17,31,.88);--line:rgba(255,255,255,.13);--muted:#bcb2c4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:#fff;font-family:Poppins,sans-serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+#progress{height:3px;position:fixed;top:0;left:0;width:0;background:linear-gradient(90deg,var(--red),var(--pink));z-index:100}
+.top{position:fixed;z-index:50;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+.brand,.sound{pointer-events:auto;background:#100d19d9;border:1px solid var(--line);padding:10px 13px;border-radius:4px;font:11px 'DM Mono';letter-spacing:1.5px}
+.brand b{color:var(--red)}.sound{color:#ffc4dc;cursor:pointer}
+.screen{display:none;min-height:100svh;position:relative;isolation:isolate;padding:100px 20px 65px;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.screen.active{display:flex;animation:enter .65s ease both}
+@keyframes enter{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.bg{position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 15% 20%,#ff46552b,transparent 38%),radial-gradient(ellipse at 85% 80%,#ff83bb25,transparent 35%),linear-gradient(135deg,#090811,#171020 60%,#090811)}
+.bg:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#fff08 1px,transparent 1px),linear-gradient(90deg,#fff08 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent)}
+.wrap{width:min(1050px,100%);position:relative;z-index:2}
+.eyebrow{font:11px 'DM Mono';letter-spacing:3px;color:var(--pink);margin-bottom:22px;text-transform:uppercase}
+h1,h2,h3,.orbit{font-family:Orbitron,sans-serif;text-transform:uppercase}
+h1{font-size:clamp(44px,9vw,96px);line-height:1.03;font-weight:900;letter-spacing:-2px}
+h2{font-size:clamp(31px,6vw,62px);line-height:1.08;margin-bottom:18px}
+.grad{background:linear-gradient(100deg,#fff,#ffb4d2 48%,#ff4655);color:transparent;background-clip:text;-webkit-background-clip:text}
+.lead{max-width:720px;margin:20px auto 28px;color:#d8cfdd;font-size:15px;line-height:1.9}
+.mono{font:11px 'DM Mono';letter-spacing:2px;color:var(--muted)}
+.btn{border:1px solid #ffffff30;background:linear-gradient(110deg,#ff4655,#ff6e9f);color:#fff;padding:15px 24px;font:700 11px Orbitron;letter-spacing:1.3px;clip-path:polygon(7% 0,100% 0,100% 76%,93% 100%,0 100%,0 24%);box-shadow:0 0 25px #ff465544;transition:.22s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 36px #ff668c88}
+.btn.secondary{background:#ffffff0a;clip-path:none;border-radius:5px;box-shadow:none}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:25px}
+.heart{font-size:62px;display:inline-block;filter:drop-shadow(0 0 22px #ff6c9c);animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.16)}}
+.scan{height:2px;width:min(400px,80%);margin:25px auto;background:linear-gradient(90deg,transparent,var(--pink),transparent);animation:scan 2.5s infinite}
+@keyframes scan{50%{transform:scaleX(.5);opacity:.45}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px auto;max-width:950px;text-align:left}
+.card{padding:22px;background:linear-gradient(145deg,#ffffff12,#ffffff05);border:1px solid var(--line);border-radius:10px;backdrop-filter:blur(9px);transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#ff9bc477}
+.card .emoji{font-size:27px;margin-bottom:12px}
+.card h3{font-size:13px;color:#ffb3d0;margin-bottom:9px}
+.card p{font-size:13px;color:#d5cbd9;line-height:1.8}
+.love-grid .card{min-height:170px}
+.unlock{border:1px solid #ff9bc466;background:#ff9bc411;color:#ffd8e8;padding:10px 15px;border-radius:30px;margin:5px;font-size:12px}
+#message{min-height:35px;margin:12px;color:#ffd0e2;font-size:14px}
+.agent-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:28px auto;max-width:1000px}
+.agent{border:1px solid var(--line);background:linear-gradient(150deg,#ffffff12,#ffffff05);border-radius:9px;padding:15px 9px;transition:.2s;cursor:pointer}
+.agent:hover,.agent.selected{border-color:var(--pink);transform:translateY(-5px);box-shadow:0 0 25px #ff6b9c25}
+.agent .portrait{height:105px;display:grid;place-items:center;font-size:49px;background:radial-gradient(circle,#ff709b55,transparent 68%);margin-bottom:10px}
+.agent strong{display:block;font:700 12px Orbitron;color:#fff}
+.agent small{display:block;color:var(--pink);font:10px 'DM Mono';margin-top:6px}
+.agent-detail{max-width:700px;margin:15px auto;padding:20px;line-height:1.8;color:#e2d8e5;font-size:14px}
+.agent-detail b{color:#ffb4d1}
+.agent-tip{font:10px 'DM Mono';color:#a99eae;letter-spacing:1px}
+.profile{display:grid;grid-template-columns:180px 1fr;gap:22px;max-width:760px;margin:25px auto;padding:22px;text-align:left}
+.agent-art{min-height:210px;display:grid;place-items:center;background:radial-gradient(circle,#ff719b55,transparent 65%),#170f1d;border:1px solid #ff9bc444;font-size:76px}
+.profile h3{font-size:30px;margin:9px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+.stat{text-align:center;padding:11px 5px;background:#ffffff09;border:1px solid var(--line)}
+.stat b{display:block;color:#ffb3d0;font:700 21px Orbitron}.stat small{font:9px 'DM Mono';color:var(--muted)}
+.cake-area{width:220px;height:195px;position:relative;margin:30px auto 15px;display:grid;place-items:end center}
+.cake{width:180px;height:100px;border-radius:12px 12px 18px 18px;background:linear-gradient(90deg,#d94d83,#ffb4d0,#d94d83);position:relative;box-shadow:0 15px 40px #ff5c9a33}
+.cake:before{content:"";position:absolute;top:-14px;left:0;width:100%;height:30px;border-radius:50%;background:#ffe0eb}
+.candle{position:absolute;bottom:111px;left:calc(50% - 5px);height:43px;width:10px;background:repeating-linear-gradient(45deg,#fff 0 6px,#ff5c91 6px 12px);z-index:2}
+.flame{position:absolute;bottom:151px;left:calc(50% - 8px);width:17px;height:25px;background:radial-gradient(ellipse at 50% 70%,#fff 0 15%,#ffd05c 40%,#ff654b 70%,transparent 72%);filter:drop-shadow(0 0 13px #ffb54d);animation:flicker .5s infinite alternate;z-index:3}
+@keyframes flicker{to{transform:rotate(6deg) scale(.85)}}
+.cake-out .flame{display:none}
+.envelope{width:180px;height:125px;margin:30px auto;background:linear-gradient(145deg,#ffb4d0,#e64d88);border-radius:8px;display:grid;place-items:center;color:#9b1c53;font-size:34px;box-shadow:0 15px 45px #ff5c9a33;cursor:pointer;transition:.25s}
+.envelope:hover{transform:translateY(-6px) rotate(-2deg)}
+.letter{display:none;max-width:690px;margin:18px auto;padding:25px;text-align:left;line-height:2;font-size:14px;color:#eee2eb}
+.letter.show{display:block;animation:enter .5s both}
+.letter strong{color:#ffb3d0}
+#particles{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.particle{position:absolute;bottom:-30px;animation:floatup linear forwards;opacity:0}
+@keyframes floatup{10%{opacity:.8}to{transform:translateY(-110vh) translateX(var(--drift)) rotate(50deg);opacity:0}}
+.confetti{position:fixed;top:-15px;width:8px;height:13px;z-index:80;pointer-events:none;animation:fall 3.4s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.1}}
+.footer{margin-top:27px;color:#7d7184;font:10px 'DM Mono';letter-spacing:2px}
+@media(max-width:750px){.cards{grid-template-columns:1fr}.agent-grid{grid-template-columns:repeat(2,1fr)}.profile{grid-template-columns:1fr}.agent-art{min-height:145px}.screen{padding-top:90px}.lead{font-size:14px}}
 </style>
 </head>
-
 <body>
+<div id="progress"></div><div id="particles"></div>
+<div class="top"><div class="brand">HAZEL<b>.exe</b> // LOVE PROTOCOL</div><button class="sound" id="sound" onclick="toggleSound()">♫ SOUND: OFF</button></div>
 
-<div class="progress" id="progress"></div>
+<section class="screen active" id="s1"><div class="bg"></div><div class="wrap">
+ <div class="eyebrow">KINGDOM // SPECIAL BIRTHDAY EVENT</div><div class="heart">♥</div>
+ <div class="mono">A SPECIAL TRANSMISSION HAS ARRIVED FOR</div><div class="scan"></div>
+ <h1>HAPPY<br><span class="grad">BIRTHDAY</span><br>HAZEL</h1>
+ <p class="lead">One very special agent has entered the server. Today's mission is not to clutch a round. It's to celebrate YOU, shower you with love, and remind you that you're an absolute legend.</p>
+ <button class="btn" onclick="go(2);ping()">▶ START THE EXPERIENCE</button>
+ <div class="footer">WARNING: EXTREME CUTENESS + LOVE BOMBING AHEAD</div>
+</div></section>
 
-<!-- PAGE 1 -->
-<section class="page active" id="page1">
-<div class="bg"></div>
-<div class="grid"></div>
+<section class="screen" id="s2"><div class="bg"></div><div class="wrap">
+ <div class="eyebrow">MISSION 01 // THE REAL OBJECTIVE</div><h2>FIRST THINGS <span class="grad">FIRST.</span></h2>
+ <p class="lead">Yes, this is Valorant themed. Yes, there are agents. But the main mission is making sure Hazel knows how loved, appreciated and genuinely lucky-to-have-met she is.</p>
+ <div class="cards">
+  <article class="card"><div class="emoji">💗</div><h3>PRIMARY OBJECTIVE</h3><p>Deliver a ridiculous amount of affection. No defusing, no planting. Just love.</p></article>
+  <article class="card"><div class="emoji">🎮</div><h3>SECONDARY OBJECTIVE</h3><p>Celebrate the Valorant pro herself. Agent select, rank, MVP status — the whole package.</p></article>
+  <article class="card"><div class="emoji">🌷</div><h3>MISSION REWARD</h3><p>A smile from Hazel, a beautiful birthday, and a whole year full of good things.</p></article>
+ </div>
+ <div class="actions"><button class="btn" onclick="go(3)">BEGIN LOVE BOMBING →</button></div>
+</div></section>
 
-<div class="tag">VALORANT // SPECIAL EVENT</div>
-<div class="heart">❤️</div>
+<section class="screen" id="s3"><div class="bg"></div><div class="wrap">
+ <div class="eyebrow">MISSION 02 // HEARTS UNDER ATTACK</div><h2>LOVE BOMBING<br><span class="grad">INITIATED.</span></h2>
+ <p class="lead">Incoming messages. All of them are for you. Tap the secret buttons to receive bonus doses of appreciation.</p>
+ <div class="cards love-grid">
+  <article class="card"><div class="emoji">🥹</div><h3>THE LUCKIEST QUEUE</h3><p>Meeting you is genuinely one of the luckiest things that happened to me. Out of all the people in this world, our paths crossed — and I'm so glad they did.</p></article>
+  <article class="card"><div class="emoji">🌸</div><h3>RARE DROP</h3><p>People like you don't come around every day. Your energy, your personality and the little things that make you YOU are genuinely special.</p></article>
+  <article class="card"><div class="emoji">💌</div><h3>JUST A REMINDER</h3><p>You deserve all the happiness, kindness, success and beautiful little moments this world has to offer. Never settle for less.</p></article>
+  <article class="card"><div class="emoji">🫶</div><h3>FAVOURITE PERSON ENERGY</h3><p>Some people make a day better just by being in it. You're definitely one of those people.</p></article>
+  <article class="card"><div class="emoji">✨</div><h3>MAIN CHARACTER</h3><p>I hope you never forget how much you have to offer. Keep shining, keep laughing and keep being your wonderful self.</p></article>
+  <article class="card"><div class="emoji">💗</div><h3>ONE MORE THING</h3><p>If meeting you was a random matchmaking moment, it was easily the best queue I've ever joined.</p></article>
+ </div>
+ <button class="unlock" onclick="bonus('You are genuinely such a lovely person, Hazel. Never forget that. 💗')">BONUS MESSAGE 01</button>
+ <button class="unlock" onclick="bonus('I hope this year gives you a million reasons to smile. 🌷')">BONUS MESSAGE 02</button>
+ <button class="unlock" onclick="bonus('Out of every random chance, getting to know you is my favourite one. 🥹')">BONUS MESSAGE 03</button>
+ <div id="message">[ TAP TO UNLOCK YOUR BONUS LOVE ]</div>
+ <div class="actions"><button class="btn" onclick="go(4)">NOW, PICK YOUR AGENT →</button></div>
+</div></section>
 
-<h1>HAPPY BIRTHDAY<br><span>HAZEL</span></h1>
+<section class="screen" id="s4"><div class="bg"></div><div class="wrap">
+ <div class="eyebrow">MISSION 03 // AGENT SELECT</div><h2>THE LOBBY IS<br><span class="grad">YOURS, HAZEL.</span></h2>
+ <p class="lead">Choose your favourite agent. Each one has a birthday-specific message. (This is an unofficial fan-made birthday page.)</p>
+ <div class="agent-grid">
+  <button class="agent" onclick="chooseAgent('Jett')"><div class="portrait">🌪️</div><strong>JETT</strong><small>DUELIST // DASH</small></button>
+  <button class="agent" onclick="chooseAgent('Sage')"><div class="portrait">💚</div><strong>SAGE</strong><small>SENTINEL // HEAL</small></button>
+  <button class="agent" onclick="chooseAgent('Reyna')"><div class="portrait">👁️</div><strong>REYNA</strong><small>DUELIST // EMPRESS</small></button>
+  <button class="agent" onclick="chooseAgent('Killjoy')"><div class="portrait">🤖</div><strong>KILLJOY</strong><small>SENTINEL // TECH</small></button>
+  <button class="agent" onclick="chooseAgent('Clove')"><div class="portrait">🦋</div><strong>CLOVE</strong><small>CONTROLLER // REBIRTH</small></button>
+ </div>
+ <div class="card agent-detail" id="agentDetail">SELECT AN AGENT TO REVEAL A SPECIAL MESSAGE ✦</div>
+ <div class="actions"><button class="btn" onclick="go(5)">LOCK IN: HAZEL →</button></div>
+</div></section>
 
-<p class="subtitle">
-A special agent has entered the server.<br>
-Today's mission is different. No enemies. No ranked games.<br>
-Just YOU, lots of love, and a whole lot of surprises.
-</p>
+<section class="screen" id="s5"><div class="bg"></div><div class="wrap">
+ <div class="eyebrow">MISSION 04 // RADIANT PERSONNEL FILE</div><h2>AGENT <span class="grad">HAZEL</span></h2>
+ <p class="lead">The one and only. The birthday girl. The MVP of this lobby and the main character of this entire website.</p>
+ <div class="card profile">
+  <div class="agent-art">✦</div><div>
+   <div class="mono">CLASSIFIED AGENT // #HAZEL001</div><h3>HAZEL</h3>
+   <p style="font-size:13px;color:#d6cbd9;line-height:1.8">Special ability: making the lobby better just by showing up. Ultimate: being effortlessly iconic. Weakness: none detected. Certified cutut sweetheart.</p>
+   <div class="stats"><div class="stat"><b>∞</b><small>CUTENESS</small></div><div class="stat"><b>100</b><small>VIBES</small></div><div class="stat"><b>MVP</b><small>ALWAYS</small></div></div>
+  </div>
+ </div>
+ <div class="cards">
+  <article class="card"><div class="emoji">🎯</div><h3>AIM: ICONIC</h3><p>May your headshots be clean and your games full of wins.</p></article>
+  <article class="card"><div class="emoji">👑</div><h3>RANK: RADIANT</h3><p>Not just in-game. Your energy deserves its own rank.</p></article>
+  <article class="card"><div class="emoji">💖</div><h3>HEART: MVP</h3><p>No leaderboard could ever measure how special you are.</p></article>
+ </div>
+ <div class="actions"><button class="btn" onclick="go(6)">UNLOCK BIRTHDAY CAKE →</button></div>
+</div></section>
 
-<button onclick="nextPage(2)">ACCEPT MISSION ❤️ →</button>
+<section class="screen" id="s6"><div class="bg"></div><div class="wrap">
+ <div class="eyebrow">MISSION 05 // BIRTHDAY BONUS ROUND</div><h2>MAKE A <span class="grad">WISH.</span></h2>
+ <p class="lead">Every Radiant deserves a birthday cake. Tap the candle to blow it out and send your wish into the universe.</p>
+ <div class="cake-area" id="cakeArea" onclick="blow()"><div class="candle"></div><div class="flame"></div><div class="cake"></div></div>
+ <div class="mono" id="wishText">TAP THE CANDLE TO MAKE A WISH ✦</div>
+ <div class="actions"><button class="btn" onclick="confetti();ping()">CELEBRATE HAZEL 🎉</button><button class="btn secondary" onclick="go(7)">ONE LAST SURPRISE →</button></div>
+</div></section>
 
-<div class="footer">CLASSIFIED MISSION // ONLY FOR HAZEL</div>
-</section>
-
-
-<!-- PAGE 2 -->
-<section class="page" id="page2">
-<div class="bg"></div>
-<div class="grid"></div>
-
-<div class="tag">MISSION 01 // LOVE DETECTED</div>
-<div class="heart">💗</div>
-
-<h1 class="love-title">LOVE BOMBING<br>INCOMING!</h1>
-
-<p class="subtitle">
-WARNING: The following messages contain an unreasonable
-amount of affection. Proceed with a smile.
-</p>
-
-<div class="cards">
-<div class="card">
-<div class="emoji">🥹</div>
-<h3>THE LUCKIEST</h3>
-Meeting you was genuinely one of the luckiest things
-that happened to me. Out of everyone in this world,
-somehow I got to meet YOU.
-</div>
-
-<div class="card">
-<div class="emoji">🌷</div>
-<h3>YOUR EXISTENCE</h3>
-I hope you realise how special you are.
-You make ordinary days feel a little more magical.
-</div>
-
-<div class="card">
-<div class="emoji">💌</div>
-<h3>MY FAVOURITE PERSON</h3>
-If I could choose all over again, I'd still be
-so happy that our paths crossed.
-</div>
-
-<div class="card">
-<div class="emoji">🫶</div>
-<h3>ONE MORE THING</h3>
-You deserve all the happiness, love and beautiful
-things this world has to offer.
-</div>
-</div>
-
-<button onclick="nextPage(3)">MORE SURPRISES? →</button>
-</section>
-
-
-<!-- PAGE 3 -->
-<section class="page" id="page3">
-<div class="bg"></div>
-<div class="grid"></div>
-
-<div class="tag">MISSION 02 // RADIANT DETECTED</div>
-<div class="heart">🎮</div>
-
-<h1 class="valorant-title">
-YOU'RE A<br>VALORANT PRO!
-</h1>
-
-<p class="subtitle">
-Okay, let's talk about the most dangerous player in the server...
-</p>
-
-<div class="cards">
-
-<div class="card">
-<div class="emoji">🎯</div>
-<h3>AIM: 100/10</h3>
-Your aim might be deadly, but your smile is even more powerful.
-</div>
-
-<div class="card">
-<div class="emoji">👑</div>
-<h3>RADIANT MATERIAL</h3>
-Not just a pro player, you're literally the MVP of my heart.
-</div>
-
-<div class="card">
-<div class="emoji">💗</div>
-<h3>MY CUTUT SWEETHEART</h3>
-Even if you bottom frag, you're still my favourite player.
-</div>
-
-<div class="card">
-<div class="emoji">🏆</div>
-<h3>PERFECT SCORE</h3>
-No leaderboard can measure how special you are.
-</div>
-
-</div>
-
-<p class="subtitle">
-May your birthday have more wins than your best ranked session!
-</p>
-
-<button onclick="nextPage(4)">UNLOCK FINAL MESSAGE 💌 →</button>
-</section>
-
-
-<!-- PAGE 4 -->
-<section class="page" id="page4">
-<div class="bg"></div>
-<div class="grid"></div>
-
-<div class="tag">MISSION 03 // FINAL TRANSMISSION</div>
-<div class="heart">💝</div>
-
-<h1 class="love-title">
-ONE LAST<br>MESSAGE...
-</h1>
-
-<div class="final-message">
-Happy Birthday, Hazel! ❤️
-
-<br><br>
-
-I genuinely hope your day is as beautiful and amazing
-as you are. I hope this new chapter of your life brings
-you endless happiness, countless memories, success,
-and everything you've ever wished for.
-
-<br><br>
-
-I'm so glad I got to meet you. You really are someone
-I'm grateful to have crossed paths with, and I hope
-you never forget how special you are.
-
-<br><br>
-
-Keep being your adorable, chaotic, talented self.
-Keep winning games, keep smiling, and never stop
-being YOU.
-
-<br><br>
-
-And remember...
-
-<br><br>
-
-<strong style="color:#ff8fb3;font-size:20px;">
-You're my favourite notification. ❤️
-</strong>
-
-<br><br>
-
-HAPPY BIRTHDAY, MY CUTUT SWEETHEART! 🫶
-</div>
-
-<br><br>
-
-<button onclick="nextPage(5)">ONE LAST SURPRISE? 🎀</button>
-
-<div class="footer">MISSION COMPLETE // HAZEL IS THE MVP</div>
-</section>
-
-
-<!-- PAGE 5 -->
-<section class="page" id="page5">
-<div class="bg"></div>
-<div class="grid"></div>
-
-<div class="tag">BONUS ROUND // INFINITE LOVE</div>
-<div class="heart">💖</div>
-
-<h1>YOU'RE THE<br><span>MVP, HAZEL.</span></h1>
-
-<p class="subtitle">
-Server status: Full of love.<br>
-Agent status: Extremely adorable.<br>
-Birthday status: ABSOLUTELY LEGENDARY.
-<br><br>
-No matter how many rounds we play,
-you're always going to be a favourite.
-<br><br>
-Sending you the biggest virtual birthday hug
-and a million imaginary heart-shaped presents.
-</p>
-
-<div style="font-size:45px;margin:15px;">🎂 💗 🎮 🌷</div>
-
-<button onclick="restart()">PLAY AGAIN ↻</button>
-
-<div class="footer">GG WP // WITH LOVE ❤️</div>
-</section>
-
+<section class="screen" id="s7"><div class="bg"></div><div class="wrap">
+ <div class="eyebrow">FINAL TRANSMISSION // FROM THE HEART</div><h2>ONE LAST<br><span class="grad">MESSAGE.</span></h2>
+ <p class="lead">The final file is encrypted. Tap the envelope to open your birthday letter.</p>
+ <div class="envelope" onclick="openLetter()">♥</div>
+ <div class="mono">[ TAP TO DECRYPT YOUR LETTER ]</div>
+ <div class="card letter" id="letter">
+  Happy Birthday, Hazel! ❤️<br><br>
+  I genuinely hope your day is as lovely and special as you are. I'm really glad our paths crossed, because meeting you is one of those little unexpected things that I'm genuinely grateful for. Out of all the people I could have met, I'm so glad I got to know you.<br><br>
+  I hope this new year of your life brings you endless happiness, exciting adventures, success, good health, beautiful memories and every little thing you've been wishing for. May your days be full of laughter, your games full of wins, your aim always be sharp and your life full of reasons to smile.<br><br>
+  Keep being your adorable, talented, chaotic and wonderful self. Never forget how special you are and how much you deserve all the good things coming your way.<br><br>
+  And remember: no matter how many rounds you play, you're always the MVP here. Thank you for being YOU. I'm genuinely lucky to have met you.<br><br>
+  <div style="text-align:center;color:#ffb3d0;font:700 clamp(18px,3vw,25px) Orbitron">HAPPY BIRTHDAY, MY CUTUT SWEETHEART. 💗</div>
+  <div style="text-align:center;margin-top:12px;color:#a99cac;font:10px 'DM Mono'">— FROM SOMEONE WHO'S REALLY GLAD TO KNOW YOU</div>
+ </div>
+ <div class="actions" id="endButtons" style="display:none"><button class="btn" onclick="confetti();ping()">MORE CONFETTI ✦</button><button class="btn secondary" onclick="go(1)">REPLAY THE WHOLE THING ↻</button></div>
+ <div class="footer">GG, HAZEL. YOU WON THIS ONE. ♥</div>
+</div></section>
 
 <script>
-let currentPage = 1;
-
-function nextPage(number) {
-    document.getElementById("page" + currentPage)
-        .classList.remove("active");
-
-    currentPage = number;
-
-    document.getElementById("page" + currentPage)
-        .classList.add("active");
-
-    document.getElementById("progress").style.width =
-        (number / 5 * 100) + "%";
-
-    window.scrollTo({top:0,behavior:"smooth"});
-}
-
-function restart() {
-    nextPage(1);
-}
-
-// Floating hearts
-const emojis = ["❤️","💗","💕","✨","🌷","💖"];
-
-function createHeart() {
-    const heart = document.createElement("div");
-    heart.className = "floating";
-    heart.innerHTML = emojis[
-        Math.floor(Math.random() * emojis.length)
-    ];
-
-    heart.style.left = Math.random() * 100 + "vw";
-    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
-    heart.style.fontSize = (15 + Math.random() * 20) + "px";
-
-    document.body.appendChild(heart);
-
-    setTimeout(() => heart.remove(),10000);
-}
-
-setInterval(createHeart,500);
+let current=1,soundOn=false,audio;
+function go(n){document.querySelector('.screen.active').classList.remove('active');current=n;document.getElementById('s'+n).classList.add('active');document.getElementById('progress').style.width=(n/7*100)+'%';scrollTo({top:0,behavior:'smooth'});}
+function bonus(t){document.getElementById('message').textContent=t;ping();}
+const agentMessages={
+ Jett:"JETT LOCKED IN! Fastest in the lobby, but Hazel still steals the spotlight. May your birthday be full of clean aces and happy moments. 🌪️",
+ Sage:"SAGE LOCKED IN! Sending you a whole lifetime supply of good energy, happiness and healing vibes. You deserve the best, Hazel. 💚",
+ Reyna:"REYNA LOCKED IN! EMPRESS ENERGY. You don't chase the spotlight — you ARE the spotlight. Have the most iconic birthday. 👑",
+ Killjoy:"KILLJOY LOCKED IN! The genius, the gadget queen, the birthday legend. Hope your day is perfectly planned and ridiculously fun. 🤖",
+ Clove:"CLOVE LOCKED IN! A little chaos, a lot of charm. May every new chapter bring you fresh reasons to smile. 🦋"
+};
+function chooseAgent(name){document.querySelectorAll('.agent').forEach(x=>x.classList.remove('selected'));event.currentTarget.classList.add('selected');document.getElementById('agentDetail').innerHTML='<b>'+name.toUpperCase()+' SELECTED ✦</b><br>'+agentMessages[name];ping();}
+function blow(){document.getElementById('cakeArea').classList.add('cake-out');document.getElementById('wishText').textContent='WISH SENT TO THE UNIVERSE ✨ HAPPY BIRTHDAY HAZEL!';confetti();ping();}
+function openLetter(){document.getElementById('letter').classList.add('show');document.getElementById('endButtons').style.display='flex';confetti();ping();}
+function confetti(){let colors=['#ff4655','#ff9bc4','#ffd166','#fff0f5','#b38cff'];for(let i=0;i<120;i++){let e=document.createElement('i');e.className='confetti';e.style.left=Math.random()*100+'vw';e.style.background=colors[Math.floor(Math.random()*colors.length)];e.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),5000);}}
+function particle(){let p=document.createElement('span');p.className='particle';p.textContent=['♥','✦','♡','✧'][Math.floor(Math.random()*4)];p.style.left=Math.random()*100+'vw';p.style.color=['#ff9bc4','#ff4655','#ffd5e5'][Math.floor(Math.random()*3)];p.style.fontSize=(12+Math.random()*18)+'px';p.style.setProperty('--drift',(Math.random()*130-65)+'px');p.style.animationDuration=(7+Math.random()*7)+'s';document.getElementById('particles').appendChild(p);setTimeout(()=>p.remove(),15000);}
+setInterval(particle,650);
+function toggleSound(){soundOn=!soundOn;document.getElementById('sound').textContent='♫ SOUND: '+(soundOn?'ON':'OFF');if(soundOn){audio=audio||new(window.AudioContext||window.webkitAudioContext)();ping();}}
+function ping(){if(!soundOn)return;try{audio=audio||new(window.AudioContext||window.webkitAudioContext)();let o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.setValueAtTime(660,audio.currentTime);o.frequency.exponentialRampToValueAtTime(990,audio.currentTime+.12);g.gain.setValueAtTime(.06,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.22);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+.23);}catch(e){}}
 </script>
-
 </body>
 </html>
